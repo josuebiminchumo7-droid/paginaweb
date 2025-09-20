@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro Rinconcito</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/4e1c2b6d4b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Botón hamburguesa -->
+  <div class="hamburger" id="hamburger">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <div class="container">
+    <!-- Menú lateral -->
+    <nav class="sidebar" id="sidebar">
+      <div class="logo">
+        <h2>🌸 Nuestro <br>
+            Rinconcito 🌸</h2>
+      </div>
+      <ul class="menu">
+        <li><a href="#inicio"><i class="fas fa-home"></i> <span>Inicio</span></a></li>
+        <li><a href="#flores"><i class="fas fa-seedling"></i> <span>Flores</span></a></li>
+      </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="content">
+      <section id="inicio" class="section inicio">
+        <h1>Bienvenida a nuestro rinconcito 💕</h1>
+        <p>Un mensaje de "buenas noches" sin destino fue <br>
+           el comienzo de todo esto, antes de conocerte mi corazon ya te pertenecia. <br>
+           Aun con la distancia entre nosotros, aquel simple mensaje cruzó el silencio <br>
+           y se volvió el hilo dorado que une nuestra hermosa historia de amor.</p>
+
+        <!-- Galería con portadas -->
+        <div class="galeria">
+          <!-- Tarjeta 1 -->
+          <div class="card">
+            <div class="card-inner">
+              <div class="card-front">Primera salida</div>
+              <div class="card-back">
+                <img src="imagenes/salida.jpg" alt="Primera salida">
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 2 -->
+          <div class="card">
+            <div class="card-inner">
+              <div class="card-front">Primer mes</div>
+              <div class="card-back">
+                <img src="imagenes/mes.jpg" alt="Primer mes">
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 3 -->
+          <div class="card">
+            <div class="card-inner">
+              <div class="card-front">Primer baño juntos</div>
+              <div class="card-back">
+                <img src="imagenes/baño.jpg" alt="Primer baño juntos">
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 4 -->
+          <div class="card">
+            <div class="card-inner">
+              <div class="card-front">Nuestre hije</div>
+              <div class="card-back">
+                <img src="imagenes/hije.jpg" alt="Nuestr@ hije">
+              </div>
+            </div>
+          </div>
+          <!-- Tarjeta 5 -->
+          <div class="card card-centro">
+            <div class="card-inner">
+              <div class="card-front">Cómo vamos</div>
+              <div class="card-back">
+                <img src="imagenes/comovamos.jpg" alt="Cómo vamos">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="flores" class="section flores">
+       <section id="flores" class="section flores">
+        <h2>Por el momento son virtuales gordita,<br>
+         ya luego las tendras fisicamente, pinky promise.</h2>
+      <p>Pero no serás espectadora.</p>
+           <iframe id="rosas-iframe" src="rosas.html" frameborder="0" style="width:100%; height:100%; border:none;"></iframe>
+      </section>
+    </main>
+  </div>
+
+  <!-- Overlay para mostrar imagen y descripción -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-content">
+      <!-- Botón para volver arriba a la izquierda -->
+      <span class="back-btn" id="backToInicio"><i class="fas fa-arrow-left"></i> Inicio</span>
+
+      <img id="overlayImage" src="" alt="Imagen ampliada">
+      <p id="overlayDescription"></p>
+    </div>
+  </div>
+
+  <script>
+    // Script para abrir/cerrar menú
+    const hamburger = document.getElementById("hamburger");
+    const sidebar = document.getElementById("sidebar");
+
+    hamburger.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+
+    // Script para abrir overlay con la imagen
+    const cards = document.querySelectorAll(".card-inner");
+    const overlay = document.getElementById("overlay");
+    const overlayImage = document.getElementById("overlayImage");
+    const overlayDescription = document.getElementById("overlayDescription");
+
+    const backToInicio = document.getElementById("backToInicio");
+
+    const descriptions = {
+      "Primera salida": "Esta foto fue de la primera vez que nos vimos, despues de tanto tiempo hablando por mensajes, nos conocimos, nunca olvidare ese dia.",
+      "Primer mes": "Nuestro primer mes gordita, ese dia la pasamos muy bien, aunque creo que te cree un nuevo trauma ya que ese dia conociste Pro jajajaja.",
+      "Primer baño juntos": "Nunca voy a olvidar la primera vez que nos bañamos juntos, entre risas, juegos y caricias… fue un día tan bonito y tan nuestro, que desde ahí supe que esos momentos simples contigo se vuelven recuerdos inolvidables.",
+      "Nuestre hije": "Una pequeña lababu, aun recuerdo la emocion en tu cara cuando abriste la caja y viste a la labubu, te veias tan tierna",
+      "Cómo vamos": "La verdad ni siquiera se como empezar gorda, en todo este tiempo que estamos juntos hemos pasado cosas muy bonitas y unicas ya que creo que ambos hemos hecho cosas juntos por primera vez, que no habiamos hecho antes con nadie y pues como toda relacion no es perfecta, obviamente hemos tenido nuestras peleas,pero lo importante es que seguimos juntos y que nos seguimos eligiendo el uno hacia el otro, siempre te digo que eres mi todo y que no me imagino mis dias sin ti, no se como vayan hacer las cosas mas adelante pero se que habran peleas pero espero que sepamos resolver esos problemas y sobre todo saber entender nuestras indiferencias, que nunca nos faltemos el respeto ni perdamos la confianza que nos tenemos, eres alguien muy importante para mi gordita, y de verdad de todo corazon espero que Dios me permita acompañarte en el camino de tu vida, quiero estar ahi para verte triunfar mi vida, espero podamos terminar el año juntos y comenzar juntos el que viene, Te amo gorda, nunca lo olvides. "
+    };
+
+    cards.forEach(card => {
+      card.addEventListener("click", () => {
+        const img = card.querySelector(".card-back img");
+        const title = card.querySelector(".card-front").innerText;
+
+        overlayImage.src = img.src;
+        overlayDescription.textContent = descriptions[title] || "";
+        overlay.classList.add("active");
+      });
+    });
+
+    // Flecha de retroceso al inicio
+    backToInicio.addEventListener("click", () => {
+      overlay.classList.remove("active");
+      document.getElementById("inicio").scrollIntoView({ behavior: "smooth" });
+    });
+    
+  </script>
+</body>
+</html>
